@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel's Poke-Portfolio | SMK Cyber Media</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Lexend:wght@300;400;700&display=swap');
+        
+        body {
+            font-family: 'Lexend', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .pixel-font {
+            font-family: 'Press+Start+2P', cursive;
+        }
+
+        .poke-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .poke-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(59, 76, 202, 0.3);
+        }
+
+        .bg-gradient-poke {
+            background: linear-gradient(135deg, #3B4CCA 0%, #FFDE00 100%);
+        }
+    </style>
+</head>
+<body class="bg-blue-50 text-slate-800 overflow-x-hidden">
+
+    <!-- Header / Nav -->
+    <nav class="fixed w-full z-50 bg-blue-700 text-yellow-400 py-4 px-6 shadow-lg">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <h1 class="pixel-font text-xs md:text-lg">DANIEL.EXE</h1>
+            <div class="hidden md:flex space-x-8 font-bold">
+                <a href="#home" class="hover:text-white transition">Home</a>
+                <a href="#skills" class="hover:text-white transition">Skills</a>
+                <a href="#blog" class="hover:text-white transition">Blog</a>
+                <a href="#projects" class="hover:text-white transition">Projects</a>
+            </div>
+            <!-- Mobile Icon -->
+            <div class="md:hidden">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex flex-col justify-center items-center pt-20 px-6 text-center bg-white relative overflow-hidden">
+        <div class="absolute top-10 right-10 opacity-20 w-40 md:w-64">
+            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png" alt="Pikachu">
+        </div>
+        <div class="absolute bottom-10 left-10 opacity-20 w-40 md:w-64">
+            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png" alt="Squirtle">
+        </div>
+
+        <h2 class="pixel-font text-blue-700 text-2xl md:text-4xl mb-6">Halo, Trainer! 👋</h2>
+        <div class="max-w-2xl bg-yellow-400 p-8 rounded-3xl border-4 border-blue-700 shadow-[8px_8px_0px_0px_rgba(59,76,202,1)]">
+            <p class="text-lg md:text-xl font-bold text-blue-900 leading-relaxed">
+                Gue <span class="text-white drop-shadow-md">Daniel Setiawan Putra</span>, lulusan SMK Cyber Media. 
+                Gue bikin portfolio ini buat pamerin "Pokedex" skill IT gue dan perjalanan gue jadi network master. 
+                Tujuan gue simpel: pengen connect sama peluang-peluang seru di dunia tech!
+            </p>
+        </div>
+        <a href="#skills" class="mt-10 px-8 py-3 bg-blue-700 text-white rounded-full font-bold hover:bg-blue-800 transition-all flex items-center gap-2">
+            Lihat Skill <i class="fas fa-arrow-down"></i>
+        </a>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-6 bg-blue-700 text-white">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="pixel-font text-center text-yellow-400 text-2xl mb-16 underline decoration-wavy">My Power Moves</h3>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Skill 1 -->
+                <div class="bg-white text-blue-900 p-6 rounded-2xl border-b-8 border-yellow-400 flex flex-col items-center text-center poke-card">
+                    <i class="fas fa-network-wired text-4xl mb-4 text-blue-600"></i>
+                    <h4 class="font-black text-xl mb-2">CISCO</h4>
+                    <p class="text-sm">Konfigurasi router & switch? Aman terkendali kayak pake Master Ball.</p>
+                </div>
+                <!-- Skill 2 -->
+                <div class="bg-white text-blue-900 p-6 rounded-2xl border-b-8 border-yellow-400 flex flex-col items-center text-center poke-card">
+                    <i class="fas fa-server text-4xl mb-4 text-blue-600"></i>
+                    <h4 class="font-black text-xl mb-2">MIKROTIK</h4>
+                    <p class="text-sm">Bandwidth management sama firewall? Udah jadi makanan sehari-hari.</p>
+                </div>
+                <!-- Skill 3 -->
+                <div class="bg-white text-blue-900 p-6 rounded-2xl border-b-8 border-yellow-400 flex flex-col items-center text-center poke-card">
+                    <i class="fab fa-linux text-4xl mb-4 text-blue-600"></i>
+                    <h4 class="font-black text-xl mb-2">DEBIAN</h4>
+                    <p class="text-sm">Ngoprek Linux server biar stabil kayak defense-nya Onix.</p>
+                </div>
+                <!-- Skill 4 -->
+                <div class="bg-white text-blue-900 p-6 rounded-2xl border-b-8 border-yellow-400 flex flex-col items-center text-center poke-card">
+                    <i class="fab fa-html5 text-4xl mb-4 text-blue-600"></i>
+                    <h4 class="font-black text-xl mb-2">HTML</h4>
+                    <p class="text-sm">Nyusun struktur web yang rapi dan user friendly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-20 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <h3 class="pixel-font text-blue-700 text-2xl mb-2">Daily Journal 📖</h3>
+                    <p class="text-gray-600 font-bold italic">Curhatan seputar tech & random thoughts.</p>
+                </div>
+                <button class="mt-4 text-blue-600 font-bold hover:underline">Lihat Semua Blog <i class="fas fa-external-link-alt"></i></button>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <article class="group cursor-pointer">
+                    <div class="overflow-hidden rounded-2xl mb-4">
+                        <div class="bg-blue-100 h-48 flex items-center justify-center group-hover:scale-105 transition duration-500">
+                             <i class="fas fa-graduation-cap text-6xl text-blue-300"></i>
+                        </div>
+                    </div>
+                    <span class="bg-yellow-400 text-blue-900 px-3 py-1 rounded-full text-xs font-bold">Tech Story</span>
+                    <h4 class="text-2xl font-black mt-2 group-hover:text-blue-600 transition">Suka Duka Lulus SMK Cyber Media</h4>
+                    <p class="text-gray-600 mt-2">Cerita perjalanan 3 tahun berjuang di lab komputer sampai akhirnya sah jadi alumni...</p>
+                </article>
+
+                <article class="group cursor-pointer">
+                    <div class="overflow-hidden rounded-2xl mb-4">
+                        <div class="bg-yellow-100 h-48 flex items-center justify-center group-hover:scale-105 transition duration-500">
+                             <i class="fas fa-terminal text-6xl text-yellow-300"></i>
+                        </div>
+                    </div>
+                    <span class="bg-blue-700 text-white px-3 py-1 rounded-full text-xs font-bold">Tutorial</span>
+                    <h4 class="text-2xl font-black mt-2 group-hover:text-blue-600 transition">Cara Cepat Setting Router Mikrotik</h4>
+                    <p class="text-gray-600 mt-2">Gak usah pusing, ini langkah simpel buat lo yang baru pertama kali megang Winbox...</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Section -->
+    <section id="projects" class="py-20 px-6 bg-yellow-400">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="pixel-font text-center text-blue-800 text-2xl mb-16">Completed Quests 🏆</h3>
+            
+            <div class="space-y-12">
+                <!-- Project 1 -->
+                <div class="bg-white p-6 md:p-10 rounded-3xl shadow-xl flex flex-col md:flex-row gap-8 items-center border-4 border-blue-700">
+                    <div class="w-full md:w-1/2 bg-blue-50 rounded-xl aspect-video flex items-center justify-center text-blue-200 text-5xl font-black border-2 border-dashed border-blue-200">
+                        [Web Kasir]
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <h4 class="text-2xl font-black text-blue-900 mb-4">Aplikasi Website Kasir</h4>
+                        <p class="text-gray-700 mb-6 font-medium">Bikin sistem transaksi yang sat-set-sat-set. Fitur lengkap mulai dari inventaris barang sampe cetak struk.</p>
+                        <div class="flex gap-2">
+                            <span class="px-4 py-1 bg-blue-100 text-blue-700 rounded-lg font-bold text-sm">HTML/CSS</span>
+                            <span class="px-4 py-1 bg-blue-100 text-blue-700 rounded-lg font-bold text-sm">PHP</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-white p-6 md:p-10 rounded-3xl shadow-xl flex flex-col md:flex-row-reverse gap-8 items-center border-4 border-blue-700">
+                    <div class="w-full md:w-1/2 bg-blue-50 rounded-xl aspect-video flex items-center justify-center text-blue-200 text-5xl font-black border-2 border-dashed border-blue-200">
+                        [Networking]
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <h4 class="text-2xl font-black text-blue-900 mb-4">Maintenance & Config Jaringan</h4>
+                        <p class="text-gray-700 mb-6 font-medium">Project real-world benerin jaringan yang lemot dan setting Cisco router biar traffic-nya lancar jaya tanpa lag.</p>
+                        <div class="flex gap-2">
+                            <span class="px-4 py-1 bg-yellow-100 text-yellow-700 rounded-lg font-bold text-sm">Cisco</span>
+                            <span class="px-4 py-1 bg-yellow-100 text-yellow-700 rounded-lg font-bold text-sm">Infra</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white py-12 px-6 text-center">
+        <div class="pixel-font text-xs mb-6 text-yellow-400">GOTTA CATCH ALL THE OPPORTUNITIES!</div>
+        <div class="flex justify-center space-x-6 mb-8">
+            <a href="#" class="text-2xl hover:text-yellow-400 transition"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-2xl hover:text-yellow-400 transition"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="text-2xl hover:text-yellow-400 transition"><i class="fab fa-github"></i></a>
+        </div>
+        <p class="text-sm opacity-50">&copy; 2024 Daniel Setiawan Putra. Built with Poké-Love at SMK Cyber Media.</p>
+    </footer>
+
+</body>
+</html>
